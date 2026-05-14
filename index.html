@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Graph Simulator</h1>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label>Graph Type:</label>
+                <select id="graphType">
+                    <option value="undirected">Undirected Graph</option>
+                    <option value="directed">Directed Graph</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label>Mode:</label>
+                <select id="mode">
+                    <option value="add-node">Add Node</option>
+                    <option value="add-edge">Add Edge</option>
+                    <option value="select">Select/Move</option>
+                    <option value="delete">Delete</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <button id="clearBtn">Clear All</button>
+                <button id="exportBtn">Export Graph</button>
+            </div>
+
+            <div class="info">
+                <p><strong>Instructions:</strong></p>
+                <p id="modeInfo">Click on canvas to add nodes</p>
+                <p>Nodes: <span id="nodeCount">0</span> | Edges: <span id="edgeCount">0</span></p>
+            </div>
+        </div>
+
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
